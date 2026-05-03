@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Cloud Library</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<!-- HERO LANDING -->
+<section id="hero">
+  <div class="hero-box">
+    <h1>📚 Cloud Library</h1>
+    <p>Discover, Read & Explore Books in the Cloud</p>
+
+    <button id="exploreBtn">Explore Library</button>
+
+    <!-- STATS -->
+    <div class="stats">
+      <div><h3>120+</h3><p>Books</p></div>
+      <div><h3>8</h3><p>Genres</p></div>
+      <div><h3>5K+</h3><p>Readers</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- MAIN APP -->
+<section id="app" class="hidden">
+
+  <!-- NAV -->
+  <div class="nav">
+    <h2>Lumina Library</h2>
+    
+  </div>
+
+  <!-- SEARCH -->
+  <div class="controls">
+    <input id="search" placeholder="Search books..." />
+    <div id="filters"></div>
+  </div>
+
+
+
+  <!-- BOOK GRID -->
+  <h2 class="section-title">📖 All Books</h2>
+  <div id="books"></div>
+
+</section>
+
+<script src="script.js"></script>
+</body>
+</html>
